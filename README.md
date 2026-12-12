@@ -1,12 +1,16 @@
-# YKS Takip — Native Android Uygulaması
+<p align="center">
+  <img src="assets/readme-banner.png" alt="YKS Takip — Kotlin, Android ve Firebase">
+</p>
+
+[Google Play](https://play.google.com/store/apps/details?id=com.abdullahdemirel.ykstakip)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-Native-3DDC84?logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Authentication%20%26%20Database-FFCA28?logo=firebase&logoColor=black)
+
+# YKS Takip
 
 YKS Takip, üniversite sınavına hazırlanan öğrencilerin çalışma süreçlerini tek yerden yönetebilmesi için Kotlin ile geliştirdiğim native Android uygulamasıdır. Uygulama; TYT ve AYT konu takibini, çalışma süresini, günlük hedefleri, deneme sonuçlarını ve sınava hazırlık araçlarını bir araya getirir.
-
-## Google Play
-
-Uygulamanın yayımlanan sürümünü Google Play üzerinden inceleyebilirsiniz:
-
-### [YKS Takip'i Google Play'de görüntüle](https://play.google.com/store/apps/details?id=com.abdullahdemirel.ykstakip)
 
 ## Ekran görüntüleri
 
